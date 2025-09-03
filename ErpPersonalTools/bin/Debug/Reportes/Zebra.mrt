@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="1">
+      <tmp Ref="2" type="DataTableSource" isKey="true">
+        <Alias>tmp</Alias>
+        <Columns isList="true" count="3">
+          <value>Lote,System.String</value>
+          <value>Producto,System.String</value>
+          <value>FechaVencimiento,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>tmp</Name>
+        <NameInSource>tmp</NameInSource>
+      </tmp>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Columns>1</Columns>
+      <Components isList="true" count="1">
+        <Datatmp Ref="4" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,0.4,7.2,2.4</ClientRectangle>
+          <Components isList="true" count="5">
+            <BarCode1 Ref="5" type="Stimulsoft.Report.BarCodes.StiBarCode" isKey="true">
+              <AutoScale>True</AutoScale>
+              <BackColor>White</BackColor>
+              <BarCodeType Ref="6" type="Stimulsoft.Report.BarCodes.StiQRCodeBarCodeType" isKey="true" />
+              <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+              <ClientRectangle>0.31,0.08,2.8,2</ClientRectangle>
+              <Code>{tmp.Lote}</Code>
+              <Conditions isList="true" count="0" />
+              <Font>Arial Narrow,8.25,Bold,Point,False,0</Font>
+              <ForeColor>Black</ForeColor>
+              <Guid>85b7fc2027204e49b4ea1c3a6963f689</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Name>BarCode1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <VertAlignment>Center</VertAlignment>
+            </BarCode1>
+            <Text3 Ref="7" type="Text" isKey="true">
+              <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>3.41,0.12,3.1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,7,Bold</Font>
+              <Guid>f0e18b12f8714c12af087aadd66ce3b5</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>PLANTACIONES DEL SOL</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text3>
+            <Text1 Ref="8" type="Text" isKey="true">
+              <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>3.4,1.69,3.3,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,7,Bold</Font>
+              <Guid>ece58166b0df426cac80d364f3bbec00</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>F.Venc: {tmp.FechaVencimiento}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Bottom</VertAlignment>
+            </Text1>
+            <Text2 Ref="9" type="Text" isKey="true">
+              <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+              <Brush>White</Brush>
+              <ClientRectangle>3.4,0.5,3.2,1.1</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,7,Bold</Font>
+              <Guid>96351ebc837c4c5a9061df7dd6a27e22</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>{tmp.Producto}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text2>
+            <Image1 Ref="10" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.6,0.09,0.4,0.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Image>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</Image>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Stretch>True</Stretch>
+            </Image1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>tmp</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>Datatmp</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </Datatmp>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>92e604f3ba4b42eab217f8a9df211133</Guid>
+      <Margins>0,0,0,0</Margins>
+      <Name>Page1</Name>
+      <PageHeight>2.5</PageHeight>
+      <PageWidth>7.2</PageWidth>
+      <Report isRef="0" />
+      <Watermark Ref="11" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+  </Pages>
+  <PreviewSettings>268435455</PreviewSettings>
+  <PrinterSettings Ref="12" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>5/26/2023 10:05:35 AM</ReportChanged>
+  <ReportCreated>2/2/2018 11:43:19 AM</ReportCreated>
+  <ReportFile>C:\Users\irvinramos\Source\Repos\ERP OPERACIONES\SoftwareCentralizadoIngley\bin\Debug\Reportes\Zebra.mrt</ReportFile>
+  <ReportGuid>4c9a551ac91448fc9e5ff98d83b78f99</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2016.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

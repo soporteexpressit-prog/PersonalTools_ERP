@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="1">
+      <tmp Ref="2" type="Stimulsoft.Report.Dictionary.StiUserSource" isKey="true">
+        <Alias>tmp</Alias>
+        <Columns isList="true" count="5">
+          <value>Campaña,System.String</value>
+          <value>Fecha,System.String</value>
+          <value>Codigo,System.String</value>
+          <value>Cultivo,System.String</value>
+          <value>Num,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>tmp</Name>
+        <NameInSource>tmp</NameInSource>
+      </tmp>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Columns>3</Columns>
+      <Components isList="true" count="1">
+        <Panel1 Ref="4" type="Panel" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0,3.4,3.6</ClientRectangle>
+          <Components isList="true" count="1">
+            <DataBand1 Ref="5" type="DataBand" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0.4,3.4,3.2</ClientRectangle>
+              <Components isList="true" count="1">
+                <BarCode2 Ref="6" type="Stimulsoft.Report.BarCodes.StiBarCode" isKey="true">
+                  <AutoScale>True</AutoScale>
+                  <BackColor>White</BackColor>
+                  <BarCodeType Ref="7" type="Stimulsoft.Report.BarCodes.StiQRCodeBarCodeType" isKey="true" />
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <ClientRectangle>0.2,0.6,3,2.6</ClientRectangle>
+                  <Code>{tmp.Codigo}</Code>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial Narrow,8.25,Bold,Point,False,0</Font>
+                  <ForeColor>Black</ForeColor>
+                  <Guid>a8ee861bf5ef4f52b9d00257ff631825</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Name>BarCode2</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <VertAlignment>Center</VertAlignment>
+                </BarCode2>
+              </Components>
+              <Conditions isList="true" count="0" />
+              <DataRelationName isNull="true" />
+              <DataSourceName>tmp</DataSourceName>
+              <Filters isList="true" count="0" />
+              <Name>DataBand1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Sort isList="true" count="0" />
+            </DataBand1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Guid>8ba74a736b5a45d4a684e7aa89087d94</Guid>
+          <Name>Panel1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+        </Panel1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>92e604f3ba4b42eab217f8a9df211133</Guid>
+      <Margins>0,0,0,0</Margins>
+      <Name>Page1</Name>
+      <PageHeight>3.8</PageHeight>
+      <PageWidth>10.4</PageWidth>
+      <Report isRef="0" />
+      <Watermark Ref="8" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+  </Pages>
+  <PreviewSettings>268435455</PreviewSettings>
+  <PrinterSettings Ref="9" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>6/22/2023 11:13:32 AM</ReportChanged>
+  <ReportCreated>2/2/2018 11:43:19 AM</ReportCreated>
+  <ReportFile>C:\Users\irvinramos\Source\Repos\ERP OPERACIONES\SoftwareCentralizadoIngley\bin\Debug\Reportes\QrCosecha.mrt</ReportFile>
+  <ReportGuid>8e4cd420df15472884069de76dd0514d</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2016.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

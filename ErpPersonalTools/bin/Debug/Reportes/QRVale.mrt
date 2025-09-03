@@ -1,0 +1,634 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="1">
+      <tmp Ref="2" type="DataTableSource" isKey="true">
+        <Alias>tmp</Alias>
+        <Columns isList="true" count="14">
+          <value>numvale,System.String</value>
+          <value>peso_neto_calidad,System.String</value>
+          <value>variedad,System.String</value>
+          <value>numbalanza,System.String</value>
+          <value>frecepcion,System.String</value>
+          <value>cholocal,System.String</value>
+          <value>fundo,System.String</value>
+          <value>numviaje,System.String</value>
+          <value>cantjabas,System.String</value>
+          <value>cultivo,System.String</value>
+          <value>numpallet,System.String</value>
+          <value>observacion,System.String</value>
+          <value>id,System.String</value>
+          <value>borrador,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>tmp</Name>
+        <NameInSource>tmp</NameInSource>
+      </tmp>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Columns>1</Columns>
+      <Components isList="true" count="1">
+        <Datatmp Ref="4" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,0.4,25,10.6</ClientRectangle>
+          <Components isList="true" count="1">
+            <Panel1 Ref="5" type="Panel" isKey="true">
+              <Border>All;Black;3;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>9.99,1.8,14.2,5.7</ClientRectangle>
+              <Components isList="true" count="31">
+                <Text3 Ref="6" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>5.43,0.06,3.1,0.8</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,18,Bold</Font>
+                  <Guid>f0e18b12f8714c12af087aadd66ce3b5</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text3</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>INGLEBY</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Bottom</VertAlignment>
+                </Text3>
+                <Text2 Ref="7" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>10.02,0.06,3.1,0.8</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,18,Bold</Font>
+                  <Guid>53e69bec17094558b6c89619dc187435</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text2</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>FARMS</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Bottom</VertAlignment>
+                </Text2>
+                <Image1 Ref="8" type="Image" isKey="true">
+                  <Brush>Transparent</Brush>
+                  <ClientRectangle>8.77,0.03,1,0.8</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Image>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</Image>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Image1</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Stretch>True</Stretch>
+                </Image1>
+                <Text25 Ref="9" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>0.22,0.45,4.3,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,14,Bold</Font>
+                  <Guid>fe72631c091140d3ad51b5f5c0ba2777</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text25</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.borrador}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Bottom</VertAlignment>
+                </Text25>
+                <Text5 Ref="10" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>4.46,2.14,2.4,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>62880a18242e4f9aa93e210649e6a023</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text5</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>F.RECEP. :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text5>
+                <Text17 Ref="11" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>6.81,2.14,2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>c6837cde7f944d0db102a2da2f4ed5cd</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text17</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.frecepcion}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text17>
+                <Text6 Ref="12" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>4.26,2.59,2.6,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>7e0a361c8ba44c37a4b3d5ce1f824192</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text6</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>CANT.JABAS :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text6>
+                <Text18 Ref="13" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>6.81,2.59,2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>0252ae47aad24027801d7baae2b43ef9</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text18</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.cantjabas}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text18>
+                <Text12 Ref="14" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>8.96,2.34,2.2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>e8acc26fa8e144f8b9d19e67ea8983c6</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text12</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>N° VIAJE :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text12>
+                <Text13 Ref="15" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>8.96,2.93,2.2,0.3</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>cfe7844aa1454e9d97b5015c389142c1</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text13</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>CULTIVO :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text13>
+                <Text22 Ref="16" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>11.22,2.34,2.8,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>c0d93dd03b9044f190266097c62395fc</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text22</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.numviaje}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text22>
+                <Text23 Ref="17" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>11.22,2.93,2.8,0.3</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>7105ed70c37e44fe8f8445414a0587ea</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text23</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.cultivo}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text23>
+                <Text7 Ref="18" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>4.46,3.14,2.4,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>53602eacd2ac47328fd89a0e47ca7c5d</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text7</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>CHOLOCAL :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text7>
+                <Text8 Ref="19" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>4.46,3.5,2.4,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>3cefa269fb52488d997911b2fafff853</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text8</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>FUNDO :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text8>
+                <Text19 Ref="20" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>6.81,3.08,2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>315f9fe040ea4f71ac045770cd6fb8ae</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text19</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.cholocal}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text19>
+                <Text20 Ref="21" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>6.81,3.5,2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>ec64e2a917e84e4abef510751bb204f1</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text20</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.fundo}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text20>
+                <Text14 Ref="22" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>8.96,3.28,2.2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>e718900f7c5a4f51b3139a765a2d7b08</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text14</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>VALE :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text14>
+                <Text24 Ref="23" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>11.22,3.28,2.8,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>11b1d9c61b59458e9b4b3fab873961be</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text24</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.numvale} - {tmp.numpallet}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text24>
+                <Text9 Ref="24" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>0.37,4.91,5.4,0.6</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Bahnschrift Condensed,11,Bold</Font>
+                  <Guid>ec54026b5cac4bf79464a66d7fc5aeff</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text9</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>PRODUC OF PERÚ / PRODUCTO PERUANO</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text9>
+                <Text10 Ref="25" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>6.09,4.91,8,0.6</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Bahnschrift Condensed,11,Bold</Font>
+                  <Guid>8f0e1e80dae749f686cbb0e17c765e93</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text10</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>PACKED AND EXPORTED BY: PLANTACIONES DEL SOL S.A.C</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text10>
+                <BarCode1 Ref="26" type="Stimulsoft.Report.BarCodes.StiBarCode" isKey="true">
+                  <AutoScale>True</AutoScale>
+                  <BackColor>White</BackColor>
+                  <BarCodeType Ref="27" type="Stimulsoft.Report.BarCodes.StiQRCodeBarCodeType" isKey="true" />
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <ClientRectangle>0.29,1.02,3.8,3.6</ClientRectangle>
+                  <Code>{tmp.id}</Code>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial Narrow,8.25,Bold,Point,False,0</Font>
+                  <ForeColor>Black</ForeColor>
+                  <Guid>85b7fc2027204e49b4ea1c3a6963f689</Guid>
+                  <HorAlignment>Center</HorAlignment>
+                  <Name>BarCode1</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <VertAlignment>Center</VertAlignment>
+                </BarCode1>
+                <Text1 Ref="28" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>4.46,1.03,2.4,0.7</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>ece58166b0df426cac80d364f3bbec00</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text1</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>VARIEDAD :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text1>
+                <Text15 Ref="29" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>7.01,1.03,7,0.7</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>0231271f60fa4034910e9a0b1f84a145</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text15</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.variedad}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text15>
+                <Text4 Ref="30" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>4.46,1.6,2.4,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>bbd9acd3d63641eb81d19c3daac09ebc</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text4</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>PESO :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text4>
+                <Text16 Ref="31" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>6.81,1.6,2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>769d1e886de240b1a3265b4134ad912a</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text16</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.peso_neto_calidad}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text16>
+                <Text11 Ref="32" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>8.93,1.74,2.2,0.7</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>16750e59753d4e9dab27eeb9f522bc74</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text11</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>N° BALANZA :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text11>
+                <Text21 Ref="33" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>11.19,1.74,2.8,0.7</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>faffa5e8659d47fc9754ec871d119484</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text21</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.numbalanza}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text21>
+                <Text26 Ref="34" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>9.01,3.8,2.2,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>c3708f37fe84455aae16a66e1b802332</Guid>
+                  <HorAlignment>Right</HorAlignment>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text26</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>CÓDIGO :</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text26>
+                <Text27 Ref="35" type="Text" isKey="true">
+                  <Border>AdvBlack;1;None;Black;1;None;Black;1;None;Black;1;None;False;2;Black</Border>
+                  <Brush>White</Brush>
+                  <ClientRectangle>11.21,3.8,2.8,0.5</ClientRectangle>
+                  <Conditions isList="true" count="0" />
+                  <Font>Arial,10,Bold</Font>
+                  <Guid>3d5de4b9c23b41f7bc08a371ae88113d</Guid>
+                  <Margins>0,0,0,0</Margins>
+                  <Name>Text27</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Text>{tmp.id}</Text>
+                  <TextBrush>Black</TextBrush>
+                  <Type>Expression</Type>
+                  <VertAlignment>Center</VertAlignment>
+                </Text27>
+                <HorizontalLinePrimitive3 Ref="36" type="HorizontalLinePrimitive" isKey="true">
+                  <ClientRectangle>0.41,4.74,13.6,0.0254</ClientRectangle>
+                  <Color>Black</Color>
+                  <EndCap Ref="37" type="Cap" isKey="true">
+                    <Color>Black</Color>
+                  </EndCap>
+                  <Guid>c43198e3ccd545d7a9db920c256ef836</Guid>
+                  <Name>HorizontalLinePrimitive3</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Size>3</Size>
+                  <StartCap Ref="38" type="Cap" isKey="true">
+                    <Color>Black</Color>
+                  </StartCap>
+                </HorizontalLinePrimitive3>
+                <HorizontalLinePrimitive2 Ref="39" type="HorizontalLinePrimitive" isKey="true">
+                  <ClientRectangle>4.58,0.94,9.4,0.0254</ClientRectangle>
+                  <Color>Black</Color>
+                  <EndCap Ref="40" type="Cap" isKey="true">
+                    <Color>Black</Color>
+                  </EndCap>
+                  <Guid>3757a7decb7e4f89af5bccf7e1989232</Guid>
+                  <Name>HorizontalLinePrimitive2</Name>
+                  <Page isRef="3" />
+                  <Parent isRef="5" />
+                  <Size>3</Size>
+                  <StartCap Ref="41" type="Cap" isKey="true">
+                    <Color>Black</Color>
+                  </StartCap>
+                </HorizontalLinePrimitive2>
+              </Components>
+              <Conditions isList="true" count="0" />
+              <Name>Panel1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+            </Panel1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>tmp</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>Datatmp</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </Datatmp>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>92e604f3ba4b42eab217f8a9df211133</Guid>
+      <Margins>0,0,0,0</Margins>
+      <Name>Page1</Name>
+      <Orientation>Landscape</Orientation>
+      <PageHeight>15</PageHeight>
+      <PageWidth>25</PageWidth>
+      <Report isRef="0" />
+      <Watermark Ref="42" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+  </Pages>
+  <PreviewSettings>268435455</PreviewSettings>
+  <PrinterSettings Ref="43" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>8/29/2023 9:23:52 AM</ReportChanged>
+  <ReportCreated>2/2/2018 11:43:19 AM</ReportCreated>
+  <ReportFile>C:\Users\irvinramos\Source\Repos\ERP OPERACIONES\SoftwareCentralizadoIngley\bin\Debug\Reportes\QRVale.mrt</ReportFile>
+  <ReportGuid>646c07f9626147dea427984f13b4cff0</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2016.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

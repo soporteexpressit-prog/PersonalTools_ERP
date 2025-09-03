@@ -1,0 +1,2145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2D81A570-6BA5-4A41-852C-37E6D3CDA61E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PersonalTools</RootNamespace>
+    <AssemblyName>PersonalTools</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Empty</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <NoStdLib>true</NoStdLib>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <NoStdLib>true</NoStdLib>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>PersonalTools.FrmLoginv2</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>reporte.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\.editorconfig">
+      <Link>Version2\.editorconfig</Link>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest" />
+    <None Include="packages.config" />
+    <None Include="Resources\nuevo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CapaDatos\CapaDatos.vbproj">
+      <Project>{1fa2565e-595c-425f-abe6-abe632e5f366}</Project>
+      <Name>CapaDatos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaNegocio\CapaNegocio.vbproj">
+      <Project>{86e801cb-a101-47fb-b47f-c00ff27ea38a}</Project>
+      <Name>CapaNegocio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaObjetos\CapaObjetos.vbproj">
+      <Project>{9de4c19a-a926-4185-a543-70774376f1c1}</Project>
+      <Name>CapaObjetos</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942">
+      <HintPath>..\packages\BouncyCastle.1.8.9\lib\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Charts">
+      <HintPath>..\Dll\DevComponents.DotNetBar.Charts.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Design">
+      <HintPath>..\Dll\DevComponents.DotNetBar.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Keyboard">
+      <HintPath>..\Dll\DevComponents.DotNetBar.Keyboard.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Layout">
+      <HintPath>..\Dll\DevComponents.DotNetBar.Layout.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Layout.Design">
+      <HintPath>..\Dll\DevComponents.DotNetBar.Layout.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Schedule">
+      <HintPath>..\Dll\DevComponents.DotNetBar.Schedule.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.SuperGrid">
+      <HintPath>..\Dll\DevComponents.DotNetBar.SuperGrid.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2">
+      <HintPath>..\Dll\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.Instrumentation">
+      <HintPath>..\Dll\DevComponents.Instrumentation.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.Instrumentation.Design">
+      <HintPath>..\Dll\DevComponents.Instrumentation.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.SuperGrid.Design">
+      <HintPath>..\Dll\DevComponents.SuperGrid.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.TreeGX">
+      <HintPath>..\Dll\DevComponents.TreeGX.dll</HintPath>
+    </Reference>
+    <Reference Include="EAGetMail, Version=5.2.2.3, Culture=neutral, PublicKeyToken=e10a0812eb29cf94, processorArchitecture=MSIL">
+      <HintPath>..\packages\EAGetMail.5.2.2.3\lib\net45\EAGetMail.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=5.7.3.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.5.7.3\lib\net45\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="GMap.NET.Core">
+      <HintPath>dll\GMap.NET.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="GMap.NET.WindowsForms">
+      <HintPath>dll\GMap.NET.WindowsForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Documents.Core.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Documents.Core.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Documents.Excel.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Documents.Excel.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Documents.IO.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Documents.IO.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Shared.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Shared.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.AppStylistSupport.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.AppStylistSupport.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.DataVisualization.Barcode.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.DataVisualization.Barcode.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.DataVisualization.Shared.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.DataVisualization.Shared.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.DataVisualization.UltraDataChart.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.DataVisualization.UltraDataChart.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.Misc.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.Misc.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.Portable.Core.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.Portable.Core.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.SupportDialogs.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.SupportDialogs.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinCalcManager.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinCalcManager.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinCalcManager.v16.1.FormulaBuilder, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinCalcManager.v16.1.FormulaBuilder.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinCarousel.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinCarousel.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinChart.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinChart.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinDataSource.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinDataSource.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinDock.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinDock.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinEditors.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinEditors.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinExplorerBar.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinExplorerBar.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinFormattedText.WordWriter.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinFormattedText.WordWriter.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinGanttView.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinGanttView.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinGrid.ExcelExport.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinGrid.ExcelExport.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinGrid.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinGrid.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinGrid.WordWriter.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinGrid.WordWriter.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinListView.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinListView.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinMaskedEdit.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinMaskedEdit.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinPivotGrid.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinPivotGrid.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinSchedule.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinSchedule.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinSpellChecker.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinSpellChecker.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinStatusBar.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinStatusBar.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinTabbedMdi.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinTabbedMdi.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinTabControl.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinTabControl.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinToolbars.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinToolbars.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.UltraWinTree.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.UltraWinTree.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Infragistics4.Win.v16.1, Version=16.1.20161.1000, Culture=neutral, PublicKeyToken=7dd5c3163f2cd0cb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Infragistics4.Win.v16.1.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.3, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.3\lib\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Identity.Client, Version=4.35.0.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Identity.Client.4.35.0\lib\net461\Microsoft.Identity.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Identity.Client.Extensions.Msal, Version=2.18.4.0, Culture=neutral, PublicKeyToken=0a613f4dd989e8ae, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Identity.Client.Extensions.Msal.2.18.4\lib\net45\Microsoft.Identity.Client.Extensions.Msal.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.JsonWebTokens, Version=6.12.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.JsonWebTokens.6.12.0\lib\net472\Microsoft.IdentityModel.JsonWebTokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Logging, Version=6.12.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Logging.6.12.0\lib\net472\Microsoft.IdentityModel.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Protocols, Version=6.8.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Protocols.6.8.0\lib\net461\Microsoft.IdentityModel.Protocols.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens, Version=6.12.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Tokens.6.12.0\lib\net472\Microsoft.IdentityModel.Tokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=1.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.1.4.1\lib\net46\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Assessment.Types, Version=1.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Assessment.Authoring.1.0.282\lib\net462\Microsoft.SqlServer.Assessment.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="MimeKit, Version=3.1.0.0, Culture=neutral, PublicKeyToken=bede1c8a46c66814, processorArchitecture=MSIL">
+      <HintPath>..\packages\MimeKit.3.1.1\lib\net46\MimeKit.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="Stimulsoft.Base, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Stimulsoft.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Stimulsoft.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls.Win, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Stimulsoft.Controls.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Editor, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Stimulsoft.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Stimulsoft.Report.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report.Win, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Dll\Stimulsoft.Report.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.4.7.0\lib\net461\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Data.SQLite, Version=1.0.115.5, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.115.5\lib\net46\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.EF6, Version=1.0.115.5, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.EF6.1.0.115.5\lib\net46\System.Data.SQLite.EF6.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.Linq, Version=1.0.115.5, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Linq.1.0.115.5\lib\net46\System.Data.SQLite.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.4.7.0\lib\net46\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.IdentityModel.Tokens.Jwt, Version=6.8.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IdentityModel.Tokens.Jwt.6.8.0\lib\net461\System.IdentityModel.Tokens.Jwt.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory.Data, Version=1.0.2.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.Data.1.0.2\lib\net461\System.Memory.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.4.7.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.ProtectedData, Version=4.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.ProtectedData.4.5.0\lib\net461\System.Security.Cryptography.ProtectedData.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Permissions, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Permissions.4.7.0\lib\net461\System.Security.Permissions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Text.Encodings.Web, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.6.0.0\lib\net461\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.6.0.0\lib\net461\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Seguridad\FrmBusquedaLugaresTrabajo.Designer.vb">
+      <DependentUpon>FrmBusquedaLugaresTrabajo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmBusquedaLugaresTrabajo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmAnexarOrdenServicio.Designer.vb">
+      <DependentUpon>v1_FrmAnexarOrdenServicio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmAnexarOrdenServicio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmRegOrdenesServicio.Designer.vb">
+      <DependentUpon>v1_FrmRegOrdenesServicio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmRegOrdenesServicio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmVerCtasAnexadas.Designer.vb">
+      <DependentUpon>v1_FrmVerCtasAnexadas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmVerCtasAnexadas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmAperturaCaja.Designer.vb">
+      <DependentUpon>v1_FrmAperturaCaja.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmAperturaCaja.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmBancos.Designer.vb">
+      <DependentUpon>v1_FrmBancos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmBancos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmBuscarConceptos.Designer.vb">
+      <DependentUpon>v1_FrmBuscarConceptos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmBuscarConceptos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmBuscarUsuariosyPersonas.Designer.vb">
+      <DependentUpon>v1_FrmBuscarUsuariosyPersonas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmBuscarUsuariosyPersonas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmCierreCaja.Designer.vb">
+      <DependentUpon>v1_FrmCierreCaja.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmCierreCaja.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmConceptosOrdenesServicio.Designer.vb">
+      <DependentUpon>v1_FrmConceptosOrdenesServicio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmConceptosOrdenesServicio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmControlCaja.Designer.vb">
+      <DependentUpon>v1_FrmControlCaja.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmControlCaja.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmCuentasxCobrar.Designer.vb">
+      <DependentUpon>v1_FrmCuentasxCobrar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmCuentasxCobrar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmCuentasxPagar.Designer.vb">
+      <DependentUpon>v1_FrmCuentasxPagar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmCuentasxPagar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmOrdenesServicio.Designer.vb">
+      <DependentUpon>v1_FrmOrdenesServicio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmOrdenesServicio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmProyectosOrdenesServicios.Designer.vb">
+      <DependentUpon>v1_FrmProyectosOrdenesServicios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmProyectosOrdenesServicios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmRegAbonos.Designer.vb">
+      <DependentUpon>v1_FrmRegAbonos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmRegAbonos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmRegMovCta.Designer.vb">
+      <DependentUpon>v1_FrmRegMovCta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmRegMovCta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmRegPersonal.Designer.vb">
+      <DependentUpon>v1_FrmRegPersonal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmRegPersonal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmReporteAbonos.Designer.vb">
+      <DependentUpon>v1_FrmReporteAbonos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmReporteAbonos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmSeriesDocumento.Designer.vb">
+      <DependentUpon>v1_FrmSeriesDocumento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmSeriesDocumento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmVerAbonos.Designer.vb">
+      <DependentUpon>v1_FrmVerAbonos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmVerAbonos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmVerArchivosMovCta.Designer.vb">
+      <DependentUpon>v1_FrmVerArchivosMovCta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ControlCaja\v1_FrmVerArchivosMovCta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FmrGeneradorQR.Designer.vb">
+      <DependentUpon>v1_FmrGeneradorQR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FmrGeneradorQR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmControlAvanceCosecha.Designer.vb">
+      <DependentUpon>v1_FrmControlAvanceCosecha.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmControlAvanceCosecha.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\FrmControlProgramacionPersonal.Designer.vb">
+      <DependentUpon>v1_FrmControlProgramacionPersonal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmControlProgramacionPersonal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\FrmCosechadoresReportados.Designer.vb">
+      <DependentUpon>v1_FrmCosechadoresReportados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmCosechadoresReportados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmPptoKilosxCultivo.Designer.vb">
+      <DependentUpon>v1_FrmPptoKilosxCultivo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmPptoKilosxCultivo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmPptoProyeccionKilos.Designer.vb">
+      <DependentUpon>v1_FrmPptoProyeccionKilos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmPptoProyeccionKilos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmPptoRegLotes.Designer.vb">
+      <DependentUpon>v1_FrmPptoRegLotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmPptoRegLotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\FrmRegProgramacionPersonal.Designer.vb">
+      <DependentUpon>v1_FrmRegProgramacionPersonal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\CultivoArandano\v1_FrmRegProgramacionPersonal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FBusProductoStock.Designer.vb">
+      <DependentUpon>v1_FBusProductoStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FBusProductoStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FKardex.Designer.vb">
+      <DependentUpon>v1_FKardex.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FKardex.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FControlStockMovInventario.Designer.vb">
+      <DependentUpon>v1_FControlStockMovInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FControlStockMovInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FAprobarTransferencia.designer.vb">
+      <DependentUpon>v1_FAprobarTransferencia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FAprobarTransferencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FReg_MovimientoInventario.designer.vb">
+      <DependentUpon>v1_FReg_MovimientoInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FReg_MovimientoInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FControlMovInventario.Designer.vb">
+      <DependentUpon>v1_FControlMovInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FControlMovInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FUnidadMedida.Designer.vb">
+      <DependentUpon>v1_FUnidadMedida.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FUnidadMedida.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FItem_Inventario.Designer.vb">
+      <DependentUpon>v1_FItem_Inventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FItem_Inventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FMant_ProductoInventario.Designer.vb">
+      <DependentUpon>v1_FMant_ProductoInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Inventario\v1_FMant_ProductoInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmAlmacenes.Designer.vb">
+      <DependentUpon>v1_FrmAlmacenes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmAlmacenes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\v1FrmBuscarSubAreas.Designer.vb">
+      <DependentUpon>v1FrmBuscarSubAreas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\v1FrmBuscarSubAreas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmConceptosHC.Designer.vb">
+      <DependentUpon>v1_FrmConceptosHC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmConceptosHC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmSupuestos.Designer.vb">
+      <DependentUpon>v1_FrmSupuestos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmSupuestos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmUnidades.Designer.vb">
+      <DependentUpon>v1_FrmUnidades.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmUnidades.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmTipoCambio.Designer.vb">
+      <DependentUpon>v1_FrmTipoCambio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmTipoCambio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmSeguimientoAprobaciones.Designer.vb">
+      <DependentUpon>v1_FrmSeguimientoAprobaciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmSeguimientoAprobaciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaConceptos.Designer.vb">
+      <DependentUpon>v1_FrmBusquedaConceptos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaConceptos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaMaestroGrupoAprobador.Designer.vb">
+      <DependentUpon>v1_FrmBusquedaMaestroGrupoAprobador.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaMaestroGrupoAprobador.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegDocumento.Designer.vb">
+      <DependentUpon>v1_FrmRegDocumento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegDocumento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAprobacionDocumento.Designer.vb">
+      <DependentUpon>v1_FrmAprobacionDocumento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAprobacionDocumento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegUserAprobadores.Designer.vb">
+      <DependentUpon>v1_FrmRegUserAprobadores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegUserAprobadores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmMaestroGrupoAprobador.Designer.vb">
+      <DependentUpon>v1_FrmMaestroGrupoAprobador.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmMaestroGrupoAprobador.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\FrmPptoRegItems.Designer.vb">
+      <DependentUpon>FrmPptoRegItems.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\FrmPptoRegItems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmControlDocumentos.Designer.vb">
+      <DependentUpon>v1_FrmControlDocumentos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmControlDocumentos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaConceptosxPpto.Designer.vb">
+      <DependentUpon>v1_FrmBusquedaConceptosxPpto.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaConceptosxPpto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaUsuarios.Designer.vb">
+      <DependentUpon>v1_FrmBusquedaUsuarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaUsuarios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmCons_EjectPpto.Designer.vb">
+      <DependentUpon>v1_FrmCons_EjectPpto.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmCons_EjectPpto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmPersonas.Designer.vb">
+      <DependentUpon>v1_FrmPersonas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmPersonas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmComunidades.Designer.vb">
+      <DependentUpon>v1_FrmComunidades.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmComunidades.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmDistritos.Designer.vb">
+      <DependentUpon>v1_FrmDistritos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmDistritos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegEjecucionPpto.Designer.vb">
+      <DependentUpon>v1_FrmRegEjecucionPpto.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegEjecucionPpto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmSede.Designer.vb">
+      <DependentUpon>v1_FrmSede.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmSede.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\Cons_ConsumoFertilizanteAgroquimicos.Designer.vb">
+      <DependentUpon>Cons_ConsumoFertilizanteAgroquimicos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\Cons_ConsumoFertilizanteAgroquimicos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\v1_FrmRecorridoAgentes.Designer.vb">
+      <DependentUpon>v1_FrmRecorridoAgentes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\v1_FrmRecorridoAgentes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAsignacionSucursalesClientes.Designer.vb">
+      <DependentUpon>v1_FrmAsignacionSucursalesClientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAsignacionSucursalesClientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\FrmMenuPrincipalv3.designer.vb">
+      <DependentUpon>FrmMenuPrincipalv3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\FrmMenuPrincipalv3.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\FrmMenuPrincipalv4.Designer.vb">
+      <DependentUpon>FrmMenuPrincipalv4.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\FrmMenuPrincipalv4.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmItems.Designer.vb">
+      <DependentUpon>v1_FrmItems.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmItems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAgentes.Designer.vb">
+      <DependentUpon>v1_FrmAgentes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAgentes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen\FControlLotesProductos.Designer.vb">
+      <DependentUpon>FControlLotesProductos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FControlLotesProductos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmDetalleInventario.Designer.vb">
+      <DependentUpon>v1_FrmDetalleInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmDetalleInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmInventario.Designer.vb">
+      <DependentUpon>v1_FrmInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAguasResiduales.Designer.vb">
+      <DependentUpon>v1_FrmAguasResiduales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmAguasResiduales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaReferencias.Designer.vb">
+      <DependentUpon>v1_FrmBusquedaReferencias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaReferencias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmAlcance3.Designer.vb">
+      <DependentUpon>v1_FrmAlcance3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmAlcance3.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmAlcance2.Designer.vb">
+      <DependentUpon>v1_FrmAlcance2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmAlcance2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmAlcance1.Designer.vb">
+      <DependentUpon>v1_FrmAlcance1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmAlcance1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmMaestroAlcances.Designer.vb">
+      <DependentUpon>v1_FrmMaestroAlcances.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Libelula\v1_FrmMaestroAlcances.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmLimitesOrganizacionales.Designer.vb">
+      <DependentUpon>v1_FrmLimitesOrganizacionales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmLimitesOrganizacionales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmEmpresas.Designer.vb">
+      <DependentUpon>v1_FrmEmpresas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\Configuracion\v1_FrmEmpresas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\FrmTipoConexionv2.Designer.vb">
+      <DependentUpon>FrmTipoConexionv2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\FrmTipoConexionv2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\FrmLoginv2.designer.vb">
+      <DependentUpon>FrmLoginv2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\FrmLoginv2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmAsignacionAreasPpto.Designer.vb">
+      <DependentUpon>FrmAsignacionAreasPpto.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmAsignacionAreasPpto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\FrmZonificacionLotes.Designer.vb">
+      <DependentUpon>FrmZonificacionLotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\FrmZonificacionLotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\FrmTrazabilidadUnidades.Designer.vb">
+      <DependentUpon>FrmTrazabilidadUnidades.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\FrmTrazabilidadUnidades.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presupuesto\FrmBusquedaItemsNav.Designer.vb">
+      <DependentUpon>FrmBusquedaItemsNav.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presupuesto\FrmBusquedaItemsNav.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presupuesto\FrmPptoxAreas.Designer.vb">
+      <DependentUpon>FrmPptoxAreas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presupuesto\FrmPptoxAreas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FMovimientoInventario.Designer.vb">
+      <DependentUpon>FMovimientoInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FMovimientoInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmUsuariosAutorizadosGruposInventario.Designer.vb">
+      <DependentUpon>FrmUsuariosAutorizadosGruposInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmUsuariosAutorizadosGruposInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presupuesto\FrmPptoProyeccion.Designer.vb">
+      <DependentUpon>FrmPptoProyeccion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presupuesto\FrmPptoProyeccion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmBusquedaAreasExamenesMedicos.Designer.vb">
+      <DependentUpon>FrmBusquedaAreasExamenesMedicos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmBusquedaAreasExamenesMedicos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmBusquedaItemsInventario.Designer.vb">
+      <DependentUpon>FrmBusquedaItemsInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmBusquedaItemsInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FAjusteInventario.Designer.vb">
+      <DependentUpon>FAjusteInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FAjusteInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen\FAjusteLote.Designer.vb">
+      <DependentUpon>FAjusteLote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FAjusteLote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen\FControlConsumo_PackingSobrantes.Designer.vb">
+      <DependentUpon>FControlConsumo_PackingSobrantes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FControlConsumo_PackingSobrantes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen\FControlConsumo_vs_Programado.Designer.vb">
+      <DependentUpon>FControlConsumo_vs_Programado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FControlConsumo_vs_Programado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmCons_Quejas.Designer.vb">
+      <DependentUpon>v1_FrmCons_Quejas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmCons_Quejas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmMaestroGrupoInventario.Designer.vb">
+      <DependentUpon>FrmMaestroGrupoInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmMaestroGrupoInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FControlInventario.Designer.vb">
+      <DependentUpon>FControlInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FControlInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen\FReportesLotes.Designer.vb">
+      <DependentUpon>FReportesLotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FReportesLotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Almacen\FMovimientoLotes.Designer.vb">
+      <DependentUpon>FMovimientoLotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FMovimientoLotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="basicas.vb" />
+    <Compile Include="Version2\ConfUsuarios\FrmUsuariosAutorizadosDescuentos.Designer.vb">
+      <DependentUpon>FrmUsuariosAutorizadosDescuentos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmUsuariosAutorizadosDescuentos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTipoConexion.Designer.vb">
+      <DependentUpon>FrmTipoConexion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTipoConexion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmCons_Capacitacion.Designer.vb">
+      <DependentUpon>FrmCons_Capacitacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmCons_Capacitacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegQuejas.Designer.vb">
+      <DependentUpon>v1_FrmRegQuejas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmRegQuejas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmRegCapacitacion.Designer.vb">
+      <DependentUpon>FrmRegCapacitacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmRegCapacitacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\FrmRegGeolocalizacion.Designer.vb">
+      <DependentUpon>FrmRegGeolocalizacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\FrmRegGeolocalizacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmRegGrupoInventario.Designer.vb">
+      <DependentUpon>FrmRegGrupoInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmRegGrupoInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmBuscarProveedores.Designer.vb">
+      <DependentUpon>FrmBuscarProveedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmBuscarProveedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmLugaresTrabajo.Designer.vb">
+      <DependentUpon>FrmLugaresTrabajo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmLugaresTrabajo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\Cons_Dream.Designer.vb">
+      <DependentUpon>Cons_Dream.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\Cons_Dream.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmFundos.Designer.vb">
+      <DependentUpon>FrmFundos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmFundos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmEncuesta.Designer.vb">
+      <DependentUpon>FrmEncuesta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmEncuesta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmNuevaCampañaPlataforma.Designer.vb">
+      <DependentUpon>FrmNuevaCampañaPlataforma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmNuevaCampañaPlataforma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmPlataforma.Designer.vb">
+      <DependentUpon>FrmPlataforma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmPlataforma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FControl_Credenciales.Designer.vb">
+      <DependentUpon>FControl_Credenciales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FControl_Credenciales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FControIISDatacenter.Designer.vb">
+      <DependentUpon>FControIISDatacenter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FControIISDatacenter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\FMant_Unidades.Designer.vb">
+      <DependentUpon>FMant_Unidades.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\FMant_Unidades.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FMant_Producto.Designer.vb">
+      <DependentUpon>FMant_Producto.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FMant_Producto.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmAsignacionItem.Designer.vb">
+      <DependentUpon>FrmAsignacionItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmAsignacionItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmBusquedaProductosFertirriego.Designer.vb">
+      <DependentUpon>FrmBusquedaProductosFertirriego.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmBusquedaProductosFertirriego.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaPersonas.Designer.vb">
+      <DependentUpon>v1_FrmBusquedaPersonas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmBusquedaPersonas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Maquinaria\FrmUnidad.Designer.vb">
+      <DependentUpon>FrmUnidad.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Maquinaria\FrmUnidad.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmMantenimientoEquipo.Designer.vb">
+      <DependentUpon>FrmMantenimientoEquipo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmMantenimientoEquipo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmMaestroExamenesMedicos.Designer.vb">
+      <DependentUpon>FrmMaestroExamenesMedicos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmMaestroExamenesMedicos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmNuevoDetalleCredencial.Designer.vb">
+      <DependentUpon>FrmNuevoDetalleCredencial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmNuevoDetalleCredencial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\FrmNuevoCtaCredencial.Designer.vb">
+      <DependentUpon>FrmNuevoCtaCredencial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\FrmNuevoCtaCredencial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmOtrosDatos.Designer.vb">
+      <DependentUpon>FrmOtrosDatos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmOtrosDatos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmItem.Designer.vb">
+      <DependentUpon>FrmItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmBusquedaModelos.Designer.vb">
+      <DependentUpon>FrmBusquedaModelos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmBusquedaModelos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmVerTrazabilidad.Designer.vb">
+      <DependentUpon>FrmVerTrazabilidad.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmVerTrazabilidad.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FMant_Encuesta.Designer.vb">
+      <DependentUpon>FMant_Encuesta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FMant_Encuesta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmActualizarEncuesta.Designer.vb">
+      <DependentUpon>FrmActualizarEncuesta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recursos Humanos\FrmActualizarEncuesta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmRegistroPozo.Designer.vb">
+      <DependentUpon>FrmRegistroPozo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmRegistroPozo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FMant_ControlIncidentes.Designer.vb">
+      <DependentUpon>FMant_ControlIncidentes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FMant_ControlIncidentes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmOAreasTrabajo.Designer.vb">
+      <DependentUpon>FrmOAreasTrabajo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmOAreasTrabajo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmBuscarEmpresas.Designer.vb">
+      <DependentUpon>FrmBuscarEmpresas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmBuscarEmpresas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmIncidencia.Designer.vb">
+      <DependentUpon>FrmIncidencia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmIncidencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmBusquedaTipoIncidente.Designer.vb">
+      <DependentUpon>FrmBusquedaTipoIncidente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmBusquedaTipoIncidente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmTipoIncidentes.Designer.vb">
+      <DependentUpon>FrmTipoIncidentes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmTipoIncidentes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmCatIncidentes.Designer.vb">
+      <DependentUpon>FrmCatIncidentes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmCatIncidentes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmEmpresas.Designer.vb">
+      <DependentUpon>FrmEmpresas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmEmpresas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmAreasTrabajo.Designer.vb">
+      <DependentUpon>FrmAreasTrabajo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmAreasTrabajo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FAsignacionPermisos.Designer.vb">
+      <DependentUpon>FAsignacionPermisos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FAsignacionPermisos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FControlConsumoEnergia.Designer.vb">
+      <DependentUpon>FControlConsumoEnergia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FControlConsumoEnergia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FMant_RegistroPozos.Designer.vb">
+      <DependentUpon>FMant_RegistroPozos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FMant_RegistroPozos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FRegConsumoEnergía.Designer.vb">
+      <DependentUpon>FRegConsumoEnergía.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FRegConsumoEnergía.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmOTiposLabores.Designer.vb">
+      <DependentUpon>FrmOTiposLabores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmOTiposLabores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmUbicacionSSGG.Designer.vb">
+      <DependentUpon>FrmUbicacionSSGG.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmUbicacionSSGG.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Seguridad\FrmCampaña.Designer.vb">
+      <DependentUpon>FrmCampaña.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Seguridad\FrmCampaña.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmOFundos.Designer.vb">
+      <DependentUpon>FrmOFundos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmOFundos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmValvulas.Designer.vb">
+      <DependentUpon>FrmValvulas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmValvulas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmLote.Designer.vb">
+      <DependentUpon>FrmLote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmLote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmTurnos.Designer.vb">
+      <DependentUpon>FrmTurnos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmTurnos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmModulos.Designer.vb">
+      <DependentUpon>FrmModulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmModulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmModelo.Designer.vb">
+      <DependentUpon>FrmModelo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmModelo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmMarcas.Designer.vb">
+      <DependentUpon>FrmMarcas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmMarcas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmTipoBien.Designer.vb">
+      <DependentUpon>FrmTipoBien.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmTipoBien.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TI\FrmCategorias.Designer.vb">
+      <DependentUpon>FrmCategorias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TI\FrmCategorias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmCargos.Designer.vb">
+      <DependentUpon>FrmCargos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmCargos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmUsuarios.Designer.vb">
+      <DependentUpon>FrmUsuarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmUsuarios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmSubAreas.Designer.vb">
+      <DependentUpon>FrmSubAreas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmSubAreas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmAreas.Designer.vb">
+      <DependentUpon>FrmAreas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\ConfUsuarios\FrmAreas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmMaestrosSG.Designer.vb">
+      <DependentUpon>FrmMaestrosSG.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServiciosGenerales\FrmMaestrosSG.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="VariablesGlobales.vb" />
+    <Compile Include="Version2\v1_FrmVisroDocumento.Designer.vb">
+      <DependentUpon>v1_FrmVisroDocumento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Version2\v1_FrmVisroDocumento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Seguridad\FrmBusquedaLugaresTrabajo.resx">
+      <DependentUpon>FrmBusquedaLugaresTrabajo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmAnexarOrdenServicio.resx">
+      <DependentUpon>v1_FrmAnexarOrdenServicio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmRegOrdenesServicio.resx">
+      <DependentUpon>v1_FrmRegOrdenesServicio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmVerCtasAnexadas.resx">
+      <DependentUpon>v1_FrmVerCtasAnexadas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmAperturaCaja.resx">
+      <DependentUpon>v1_FrmAperturaCaja.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmBancos.resx">
+      <DependentUpon>v1_FrmBancos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmBuscarConceptos.resx">
+      <DependentUpon>v1_FrmBuscarConceptos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmBuscarUsuariosyPersonas.resx">
+      <DependentUpon>v1_FrmBuscarUsuariosyPersonas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmCierreCaja.resx">
+      <DependentUpon>v1_FrmCierreCaja.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmConceptosOrdenesServicio.resx">
+      <DependentUpon>v1_FrmConceptosOrdenesServicio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmControlCaja.resx">
+      <DependentUpon>v1_FrmControlCaja.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmCuentasxCobrar.resx">
+      <DependentUpon>v1_FrmCuentasxCobrar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmCuentasxPagar.resx">
+      <DependentUpon>v1_FrmCuentasxPagar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\Ordenes Servicio\v1_FrmOrdenesServicio.resx">
+      <DependentUpon>v1_FrmOrdenesServicio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmProyectosOrdenesServicios.resx">
+      <DependentUpon>v1_FrmProyectosOrdenesServicios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmRegAbonos.resx">
+      <DependentUpon>v1_FrmRegAbonos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmRegMovCta.resx">
+      <DependentUpon>v1_FrmRegMovCta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmRegPersonal.resx">
+      <DependentUpon>v1_FrmRegPersonal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmReporteAbonos.resx">
+      <DependentUpon>v1_FrmReporteAbonos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmSeriesDocumento.resx">
+      <DependentUpon>v1_FrmSeriesDocumento.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmVerAbonos.resx">
+      <DependentUpon>v1_FrmVerAbonos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ControlCaja\v1_FrmVerArchivosMovCta.resx">
+      <DependentUpon>v1_FrmVerArchivosMovCta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\v1_FmrGeneradorQR.resx">
+      <DependentUpon>v1_FmrGeneradorQR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\v1_FrmControlAvanceCosecha.resx">
+      <DependentUpon>v1_FrmControlAvanceCosecha.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\FrmControlProgramacionPersonal.resx">
+      <DependentUpon>v1_FrmControlProgramacionPersonal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\FrmCosechadoresReportados.resx">
+      <DependentUpon>v1_FrmCosechadoresReportados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\v1_FrmPptoKilosxCultivo.resx">
+      <DependentUpon>v1_FrmPptoKilosxCultivo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\v1_FrmPptoProyeccionKilos.resx">
+      <DependentUpon>v1_FrmPptoProyeccionKilos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\v1_FrmPptoRegLotes.resx">
+      <DependentUpon>v1_FrmPptoRegLotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\CultivoArandano\FrmRegProgramacionPersonal.resx">
+      <DependentUpon>v1_FrmRegProgramacionPersonal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FBusProductoStock.resx">
+      <DependentUpon>v1_FBusProductoStock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FKardex.resx">
+      <DependentUpon>v1_FKardex.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FControlStockMovInventario.resx">
+      <DependentUpon>v1_FControlStockMovInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FAprobarTransferencia.resx">
+      <DependentUpon>v1_FAprobarTransferencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FReg_MovimientoInventario.resx">
+      <DependentUpon>v1_FReg_MovimientoInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FControlMovInventario.resx">
+      <DependentUpon>v1_FControlMovInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FUnidadMedida.resx">
+      <DependentUpon>v1_FUnidadMedida.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FItem_Inventario.resx">
+      <DependentUpon>v1_FItem_Inventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Inventario\v1_FMant_ProductoInventario.resx">
+      <DependentUpon>v1_FMant_ProductoInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Configuracion\v1_FrmAlmacenes.resx">
+      <DependentUpon>v1_FrmAlmacenes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\v1FrmBuscarSubAreas.resx">
+      <DependentUpon>v1FrmBuscarSubAreas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmConceptosHC.resx">
+      <DependentUpon>v1_FrmConceptosHC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmSupuestos.resx">
+      <DependentUpon>v1_FrmSupuestos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmUnidades.resx">
+      <DependentUpon>v1_FrmUnidades.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmTipoCambio.resx">
+      <DependentUpon>v1_FrmTipoCambio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmSeguimientoAprobaciones.resx">
+      <DependentUpon>v1_FrmSeguimientoAprobaciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmBusquedaConceptos.resx">
+      <DependentUpon>v1_FrmBusquedaConceptos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmBusquedaMaestroGrupoAprobador.resx">
+      <DependentUpon>v1_FrmBusquedaMaestroGrupoAprobador.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmRegDocumento.resx">
+      <DependentUpon>v1_FrmRegDocumento.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmAprobacionDocumento.resx">
+      <DependentUpon>v1_FrmAprobacionDocumento.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmRegUserAprobadores.resx">
+      <DependentUpon>v1_FrmRegUserAprobadores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmMaestroGrupoAprobador.resx">
+      <DependentUpon>v1_FrmMaestroGrupoAprobador.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\FrmPptoRegItems.resx">
+      <DependentUpon>FrmPptoRegItems.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmControlDocumentos.resx">
+      <DependentUpon>v1_FrmControlDocumentos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmBusquedaConceptosxPpto.resx">
+      <DependentUpon>v1_FrmBusquedaConceptosxPpto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmBusquedaUsuarios.resx">
+      <DependentUpon>v1_FrmBusquedaUsuarios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmCons_EjectPpto.resx">
+      <DependentUpon>v1_FrmCons_EjectPpto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmPersonas.resx">
+      <DependentUpon>v1_FrmPersonas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmComunidades.resx">
+      <DependentUpon>v1_FrmComunidades.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Configuracion\v1_FrmDistritos.resx">
+      <DependentUpon>v1_FrmDistritos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmRegEjecucionPpto.resx">
+      <DependentUpon>v1_FrmRegEjecucionPpto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Configuracion\v1_FrmSede.resx">
+      <DependentUpon>v1_FrmSede.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\Cons_ConsumoFertilizanteAgroquimicos.resx">
+      <DependentUpon>Cons_ConsumoFertilizanteAgroquimicos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\v1_FrmRecorridoAgentes.resx">
+      <DependentUpon>v1_FrmRecorridoAgentes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmAsignacionSucursalesClientes.resx">
+      <DependentUpon>v1_FrmAsignacionSucursalesClientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\FrmMenuPrincipalv3.resx">
+      <DependentUpon>FrmMenuPrincipalv3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\FrmMenuPrincipalv4.resx">
+      <DependentUpon>FrmMenuPrincipalv4.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmItems.resx">
+      <DependentUpon>v1_FrmItems.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmAgentes.resx">
+      <DependentUpon>v1_FrmAgentes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FControlLotesProductos.resx">
+      <DependentUpon>FControlLotesProductos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmDetalleInventario.resx">
+      <DependentUpon>v1_FrmDetalleInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmInventario.resx">
+      <DependentUpon>v1_FrmInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmAguasResiduales.resx">
+      <DependentUpon>v1_FrmAguasResiduales.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmBusquedaReferencias.resx">
+      <DependentUpon>v1_FrmBusquedaReferencias.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmAlcance3.resx">
+      <DependentUpon>v1_FrmAlcance3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmAlcance2.resx">
+      <DependentUpon>v1_FrmAlcance2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmAlcance1.resx">
+      <DependentUpon>v1_FrmAlcance1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Libelula\v1_FrmMaestroAlcances.resx">
+      <DependentUpon>v1_FrmMaestroAlcances.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmLimitesOrganizacionales.resx">
+      <DependentUpon>v1_FrmLimitesOrganizacionales.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\Configuracion\v1_FrmEmpresas.resx">
+      <DependentUpon>v1_FrmEmpresas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\FrmTipoConexionv2.resx">
+      <DependentUpon>FrmTipoConexionv2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\FrmLoginv2.resx">
+      <DependentUpon>FrmLoginv2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmAsignacionAreasPpto.resx">
+      <DependentUpon>FrmAsignacionAreasPpto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\FrmZonificacionLotes.resx">
+      <DependentUpon>FrmZonificacionLotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\FrmTrazabilidadUnidades.resx">
+      <DependentUpon>FrmTrazabilidadUnidades.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presupuesto\FrmBusquedaItemsNav.resx">
+      <DependentUpon>FrmBusquedaItemsNav.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presupuesto\FrmPptoxAreas.resx">
+      <DependentUpon>FrmPptoxAreas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FMovimientoInventario.resx">
+      <DependentUpon>FMovimientoInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmUsuariosAutorizadosGruposInventario.resx">
+      <DependentUpon>FrmUsuariosAutorizadosGruposInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presupuesto\FrmPptoProyeccion.resx">
+      <DependentUpon>FrmPptoProyeccion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmBusquedaAreasExamenesMedicos.resx">
+      <DependentUpon>FrmBusquedaAreasExamenesMedicos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmBusquedaItemsInventario.resx">
+      <DependentUpon>FrmBusquedaItemsInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FAjusteInventario.resx">
+      <DependentUpon>FAjusteInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FAjusteLote.resx">
+      <DependentUpon>FAjusteLote.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FControlConsumo_PackingSobrantes.resx">
+      <DependentUpon>FControlConsumo_PackingSobrantes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FControlConsumo_vs_Programado.resx">
+      <DependentUpon>FControlConsumo_vs_Programado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmCons_Quejas.resx">
+      <DependentUpon>v1_FrmCons_Quejas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmMaestroGrupoInventario.resx">
+      <DependentUpon>FrmMaestroGrupoInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FControlInventario.resx">
+      <DependentUpon>FControlInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FReportesLotes.resx">
+      <DependentUpon>FReportesLotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FMovimientoLotes.resx">
+      <DependentUpon>FMovimientoLotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmUsuariosAutorizadosDescuentos.resx">
+      <DependentUpon>FrmUsuariosAutorizadosDescuentos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmTipoConexion.resx">
+      <DependentUpon>FrmTipoConexion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmCons_Capacitacion.resx">
+      <DependentUpon>FrmCons_Capacitacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmRegQuejas.resx">
+      <DependentUpon>v1_FrmRegQuejas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmRegCapacitacion.resx">
+      <DependentUpon>FrmRegCapacitacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\FrmRegGeolocalizacion.resx">
+      <DependentUpon>FrmRegGeolocalizacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmRegGrupoInventario.resx">
+      <DependentUpon>FrmRegGrupoInventario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmBuscarProveedores.resx">
+      <DependentUpon>FrmBuscarProveedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmLugaresTrabajo.resx">
+      <DependentUpon>FrmLugaresTrabajo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\Cons_Dream.resx">
+      <DependentUpon>Cons_Dream.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmFundos.resx">
+      <DependentUpon>FrmFundos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmEncuesta.resx">
+      <DependentUpon>FrmEncuesta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmNuevaCampañaPlataforma.resx">
+      <DependentUpon>FrmNuevaCampañaPlataforma.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmPlataforma.resx">
+      <DependentUpon>FrmPlataforma.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FControl_Credenciales.resx">
+      <DependentUpon>FControl_Credenciales.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FControIISDatacenter.resx">
+      <DependentUpon>FControIISDatacenter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\FMant_Unidades.resx">
+      <DependentUpon>FMant_Unidades.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FMant_Producto.resx">
+      <DependentUpon>FMant_Producto.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmAsignacionItem.resx">
+      <DependentUpon>FrmAsignacionItem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmBusquedaProductosFertirriego.resx">
+      <DependentUpon>FrmBusquedaProductosFertirriego.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmBusquedaPersonas.resx">
+      <DependentUpon>v1_FrmBusquedaPersonas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Maquinaria\FrmUnidad.resx">
+      <DependentUpon>FrmUnidad.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmMantenimientoEquipo.resx">
+      <DependentUpon>FrmMantenimientoEquipo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmMaestroExamenesMedicos.resx">
+      <DependentUpon>FrmMaestroExamenesMedicos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmNuevoDetalleCredencial.resx">
+      <DependentUpon>FrmNuevoDetalleCredencial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\FrmNuevoCtaCredencial.resx">
+      <DependentUpon>FrmNuevoCtaCredencial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmOtrosDatos.resx">
+      <DependentUpon>FrmOtrosDatos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmItem.resx">
+      <DependentUpon>FrmItem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmBusquedaModelos.resx">
+      <DependentUpon>FrmBusquedaModelos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmVerTrazabilidad.resx">
+      <DependentUpon>FrmVerTrazabilidad.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FMant_Encuesta.resx">
+      <DependentUpon>FMant_Encuesta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recursos Humanos\FrmActualizarEncuesta.resx">
+      <DependentUpon>FrmActualizarEncuesta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmRegistroPozo.resx">
+      <DependentUpon>FrmRegistroPozo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FMant_ControlIncidentes.resx">
+      <DependentUpon>FMant_ControlIncidentes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmOAreasTrabajo.resx">
+      <DependentUpon>FrmOAreasTrabajo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmBuscarEmpresas.resx">
+      <DependentUpon>FrmBuscarEmpresas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmIncidencia.resx">
+      <DependentUpon>FrmIncidencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmBusquedaTipoIncidente.resx">
+      <DependentUpon>FrmBusquedaTipoIncidente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmTipoIncidentes.resx">
+      <DependentUpon>FrmTipoIncidentes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmCatIncidentes.resx">
+      <DependentUpon>FrmCatIncidentes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmEmpresas.resx">
+      <DependentUpon>FrmEmpresas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmAreasTrabajo.resx">
+      <DependentUpon>FrmAreasTrabajo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FAsignacionPermisos.resx">
+      <DependentUpon>FAsignacionPermisos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FControlConsumoEnergia.resx">
+      <DependentUpon>FControlConsumoEnergia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FMant_RegistroPozos.resx">
+      <DependentUpon>FMant_RegistroPozos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FRegConsumoEnergía.resx">
+      <DependentUpon>FRegConsumoEnergía.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmOTiposLabores.resx">
+      <DependentUpon>FrmOTiposLabores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmUbicacionSSGG.resx">
+      <DependentUpon>FrmUbicacionSSGG.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Seguridad\FrmCampaña.resx">
+      <DependentUpon>FrmCampaña.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmOFundos.resx">
+      <DependentUpon>FrmOFundos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmValvulas.resx">
+      <DependentUpon>FrmValvulas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmLote.resx">
+      <DependentUpon>FrmLote.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmTurnos.resx">
+      <DependentUpon>FrmTurnos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmModulos.resx">
+      <DependentUpon>FrmModulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmModelo.resx">
+      <DependentUpon>FrmModelo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmMarcas.resx">
+      <DependentUpon>FrmMarcas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmTipoBien.resx">
+      <DependentUpon>FrmTipoBien.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TI\FrmCategorias.resx">
+      <DependentUpon>FrmCategorias.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmCargos.resx">
+      <DependentUpon>FrmCargos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmUsuarios.resx">
+      <DependentUpon>FrmUsuarios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmSubAreas.resx">
+      <DependentUpon>FrmSubAreas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\ConfUsuarios\FrmAreas.resx">
+      <DependentUpon>FrmAreas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServiciosGenerales\FrmMaestrosSG.resx">
+      <DependentUpon>FrmMaestrosSG.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Version2\v1_FrmVisroDocumento.resx">
+      <DependentUpon>v1_FrmVisroDocumento.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\modificar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\guardar1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\door_out.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono_lista.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ingleby-Farms-Logo-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FolderClosed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_folder_configurar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_guardar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cerrar2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\valvulas.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondo_logistica.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono_minimizar2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondo_logistica1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ingleby-Farms-Logo-11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imageonline-co-whitebackgroundremoved %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imageonline-co-whitebackgroundremoved.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imageonline-co-whitebackgroundremoved %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\actualizar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lupa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sin_imagen.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ico_operaciones.ico" />
+    <Content Include="logo.ico" />
+    <Content Include="monitor-de-pc.ico" />
+    <Content Include="reporte.ico" />
+    <None Include="Resources\ico_arandano_v2.png" />
+    <None Include="Resources\ico_caja_v2.png" />
+    <None Include="Resources\Captura.JPG" />
+    <None Include="Resources\img.png" />
+    <None Include="Resources\ico_caja.png" />
+    <None Include="Resources\ico_facturacion.png" />
+    <None Include="Resources\libelula.png" />
+    <None Include="Resources\datos_generales.png" />
+    <None Include="Resources\responsabilidad32.png" />
+    <None Include="Resources\produccion32.png" />
+    <None Include="Resources\tecnologia32.png" />
+    <None Include="Resources\presupuesto32.png" />
+    <None Include="Resources\recursohumano32.png" />
+    <None Include="Resources\oficial-de-policia.png" />
+    <None Include="Resources\tractor.png" />
+    <None Include="Resources\TecnologiaInformacion.png" />
+    <None Include="Resources\Sustentabilidad.png" />
+    <None Include="Resources\recursohumano.png" />
+    <None Include="Resources\producción.png" />
+    <None Include="Resources\presupuesto.png" />
+    <None Include="Resources\oficial.png" />
+    <None Include="Resources\logistica.png" />
+    <None Include="Resources\configuracion.png" />
+    <None Include="Resources\almacen.png" />
+    <None Include="Resources\flecha_transparente.png" />
+    <None Include="Resources\flecha1.png" />
+    <None Include="Resources\proteger.png" />
+    <None Include="Resources\huella-de-carbono.png" />
+    <None Include="Resources\icono_2.png" />
+    <None Include="Resources\imagen de fondo.jpg" />
+    <None Include="Resources\icon_arandano.png" />
+    <None Include="Resources\ico_uva_verde_mediano.png" />
+    <None Include="Resources\ico_uva_verde.png" />
+    <None Include="Resources\ico_palta.png" />
+    <None Include="Resources\blue.png" />
+    <None Include="Resources\red-pushpin.png" />
+    <None Include="Resources\orange.png" />
+    <None Include="Resources\grn-pushpin.png" />
+    <None Include="Resources\ylw-pushpin.png" />
+    <None Include="Resources\blue-pushpin.png" />
+    <None Include="Resources\red-dot.png" />
+    <None Include="Resources\orange-dot.png" />
+    <None Include="Resources\green-dot.png" />
+    <None Include="Resources\yellow-dot.png" />
+    <None Include="Resources\blue-dot.png" />
+    <None Include="Resources\satellite-space.gif" />
+    <None Include="Resources\icono_packing.png" />
+    <None Include="Resources\logo.png" />
+    <None Include="Resources\logo_ingleby.png" />
+    <None Include="Resources\icono_costos.png" />
+    <None Include="Resources\excel2.png" />
+    <None Include="Resources\icon_ti.png" />
+    <None Include="Resources\icon_maquinaria.png" />
+    <None Include="Resources\icon_logistica.png" />
+    <None Include="Resources\icon_almacen.png" />
+    <None Include="Resources\icon_recursos_humanos.png" />
+    <None Include="Resources\icon_configuracion.png" />
+    <None Include="Resources\icon_servicios_generales.png" />
+    <None Include="Resources\icon_seguridad.png" />
+    <None Include="Resources\carpeta.png" />
+    <None Include="Resources\subir-archivo.png" />
+    <None Include="Resources\portapapeles.png" />
+    <None Include="Resources\tarea-completada.png" />
+    <None Include="Resources\carrito-de-compras.png" />
+    <None Include="Resources\operaciones1.jpg" />
+    <None Include="Resources\operaciones.jpg" />
+    <None Include="Resources\flecha.png" />
+    <None Include="Resources\pp.jpeg" />
+    <None Include="Resources\document1.png" />
+    <None Include="Resources\document.png" />
+    <None Include="Resources\impresora_distrinort.png" />
+    <None Include="Resources\excel_distrinor.png" />
+    <None Include="Resources\cargando.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Analyzer Include="..\packages\SonarAnalyzer.VisualBasic.9.17.0.82934\analyzers\Google.Protobuf.dll" />
+    <Analyzer Include="..\packages\SonarAnalyzer.VisualBasic.9.17.0.82934\analyzers\SonarAnalyzer.CFG.dll" />
+    <Analyzer Include="..\packages\SonarAnalyzer.VisualBasic.9.17.0.82934\analyzers\SonarAnalyzer.dll" />
+    <Analyzer Include="..\packages\SonarAnalyzer.VisualBasic.9.17.0.82934\analyzers\SonarAnalyzer.VisualBasic.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.115.5\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.115.5\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.115.5\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets" Condition="Exists('..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.115.5\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" />
+  <Import Project="..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets" Condition="Exists('..\packages\System.Text.Json.6.0.0\build\System.Text.Json.targets')" />
+</Project>

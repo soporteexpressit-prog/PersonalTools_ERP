@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\PersonalToolsERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA2565E-595C-425F-ABE6-ABE632E5F366}|CapaDatos\\CapaDatos.vbproj|c:\\proyectos\\personaltoolserp\\capadatos\\cdconexion.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{1FA2565E-595C-425F-ABE6-ABE632E5F366}|CapaDatos\\CapaDatos.vbproj|solutionrelative:capadatos\\cdconexion.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D81A570-6BA5-4A41-852C-37E6D3CDA61E}|ErpPersonalTools\\Formularios.vbproj|C:\\Proyectos\\PersonalToolsERP\\erppersonaltools\\version2\\v1_frmcons_quejas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2D81A570-6BA5-4A41-852C-37E6D3CDA61E}|ErpPersonalTools\\Formularios.vbproj|solutionrelative:erppersonaltools\\version2\\v1_frmcons_quejas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D81A570-6BA5-4A41-852C-37E6D3CDA61E}|ErpPersonalTools\\Formularios.vbproj|C:\\Proyectos\\PersonalToolsERP\\erppersonaltools\\version2\\v1_frmcons_quejas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2D81A570-6BA5-4A41-852C-37E6D3CDA61E}|ErpPersonalTools\\Formularios.vbproj|solutionrelative:erppersonaltools\\version2\\v1_frmcons_quejas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 185,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CdConexion.vb",
+              "DocumentMoniker": "C:\\Proyectos\\PersonalToolsERP\\CapaDatos\\CdConexion.vb",
+              "RelativeDocumentMoniker": "CapaDatos\\CdConexion.vb",
+              "ToolTip": "C:\\Proyectos\\PersonalToolsERP\\CapaDatos\\CdConexion.vb",
+              "RelativeToolTip": "CapaDatos\\CdConexion.vb",
+              "ViewState": "AQIAABIAAAAAZ2ZmZmYAwCIAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-04-22T22:55:17.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "v1_FrmCons_Quejas.vb",
+              "DocumentMoniker": "C:\\Proyectos\\PersonalToolsERP\\ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb",
+              "RelativeDocumentMoniker": "ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb",
+              "ToolTip": "C:\\Proyectos\\PersonalToolsERP\\ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb",
+              "RelativeToolTip": "ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb",
+              "ViewState": "AQIAAAEAAADAmZmZmVkqwCUAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-04-22T22:54:57.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "v1_FrmCons_Quejas.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Proyectos\\PersonalToolsERP\\ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb",
+              "RelativeDocumentMoniker": "ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\PersonalToolsERP\\ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\Users\\USER\\source\\repos\\PersonalToolsERP\\ErpPersonalTools\\Version2\\v1_FrmCons_Quejas.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-04-22T22:54:58.235Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
